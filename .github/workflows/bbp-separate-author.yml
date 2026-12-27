@@ -1,0 +1,8 @@
+name: bbp separate author probe
+on:
+  workflow_dispatch:
+jobs:
+  harmless:
+    runs-on: ubuntu-latest
+    steps:
+      - run: printf '%s\n' 'bbp attacker-owned fork canary'
